@@ -13,4 +13,4 @@ A REST API built using Flask that performs CRUD operations on books.
 - Flask
 
 ## Run
-python app.py
+app.py
